@@ -1,16 +1,16 @@
 {
   "metadata": {
     "name": "Hypixel SkyBlock Dyes",
-    "version": "2.0.1",
-    "lastUpdated": "2026-11-08",
-    "status": "Contains 72 dyes",
+    "version": "3.1.0",
+    "lastUpdated": "2026-12-02",
+    "status": "Contains 72 dyes (69 SkyBlock dyes and 3 armor gradients)",
     "patchNotes": "Last added: Sludge and Spirit dyes"
   },
   "entries": [
     {
       "id": "aquamarine_dye",
       "hypixelId": "DYE_AQUAMARINE",
-      "displayName": "Aquamarine 1 Dye",
+      "displayName": "Aquamarine Dye",
       "color": "#7FFFD4"
     },
     {
@@ -3486,7 +3486,6 @@
       "displayName": "[Armor] Crystal Gradient",
       "colors": [
         "#1F0030",
-        "#1F0030",
         "#46085E",
         "#54146E",
         "#5D1C78",
@@ -3501,7 +3500,6 @@
         "#D9C1E3",
         "#E5D1ED",
         "#EFE1F5",
-        "#FCF3FF",
         "#FCF3FF"
       ],
       "loopType": "PINGPONG",

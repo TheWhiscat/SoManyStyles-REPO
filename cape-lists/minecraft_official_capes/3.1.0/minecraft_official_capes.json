@@ -1,10 +1,10 @@
 {
   "metadata": {
     "name": "Minecraft Official Capes",
-    "version": "2.0.1",
-    "lastUpdated": "2026-11-08",
-    "status": "Contains 104 capes",
-    "patchNotes": "Last added: Halloween Cape"
+    "version": "3.1.0",
+    "lastUpdated": "2026-12-02",
+    "status": "Contains 105 capes",
+    "patchNotes": "Last added: Snow Golem Cape"
   },
   "entries": [
     {
@@ -18,7 +18,7 @@
     },
     {
       "id": "4j_studios",
-      "displayName": "4J Studios 1 Cape",
+      "displayName": "4J Studios Cape",
       "texture": "4j_studios.png",
       "tags": [
         "minecraft",
@@ -111,8 +111,8 @@
       "displayName": "Cheapsh0t\u0027s Cape",
       "texture": "cheapsh0ts.png",
       "tags": [
-        "minecraft",
         "cheapshots",
+        "minecraft",
         "official"
       ]
     },
@@ -804,6 +804,15 @@
       "id": "snail",
       "displayName": "Snail Cape",
       "texture": "snail.png",
+      "tags": [
+        "minecraft",
+        "official"
+      ]
+    },
+    {
+      "id": "snow_golem",
+      "displayName": "Snow Golem Cape",
+      "texture": "snow_golem.png",
       "tags": [
         "minecraft",
         "official"

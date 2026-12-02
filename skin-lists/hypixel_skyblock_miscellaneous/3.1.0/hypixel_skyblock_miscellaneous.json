@@ -1,10 +1,10 @@
 {
   "metadata": {
     "name": "Hypixel SkyBlock Miscellaneous",
-    "version": "2.0.1",
-    "lastUpdated": "2026-11-08",
-    "status": "Contains various miscellaneous skins with 559 variants",
-    "patchNotes": "Last added: Dye textures"
+    "version": "3.1.0",
+    "lastUpdated": "2026-12-02",
+    "status": "Contains various miscellaneous skins with 562 variants",
+    "patchNotes": "Last added: Copper Golem Pet"
   },
   "sections": [
     {
@@ -21,7 +21,7 @@
           "variants": [
             {
               "id": "awakened_eye",
-              "displayName": "Awakened 1 Eye",
+              "displayName": "Awakened Eye",
               "frames": [
                 "ewogICJ0aW1lc3RhbXAiIDogMTcxMDgxODY1NzQwNSwKICAicHJvZmlsZUlkIiA6ICJiZDNhNWRmY2ZkZjg0NDczOTViZDJiZmUwNGY0YzAzMiIsCiAgInByb2ZpbGVOYW1lIiA6ICJwcmVja3Jhc25vIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzhkNTlmNGRkYmIyYTA5NGMxZGE3NjU0YzFlYmY5ZDg1MTVhMmI3NWEyMjBmZDczYTY1MTM1MDcyZTM4ZDRmNjAiCiAgICB9CiAgfQp9"
               ],
@@ -1694,6 +1694,14 @@
               "fixedFrameTicks": 200
             },
             {
+              "id": "wolfhound_helmet",
+              "displayName": "Wolfhound Helmet",
+              "frames": [
+                "ewogICJ0aW1lc3RhbXAiIDogMTc5NDI0NjMyODAyNCwKICAicHJvZmlsZUlkIiA6ICI3NzQ3ODc3M2ExZTE0NzUxODE0M2Q5ZDA5YTc1NmQ2MiIsCiAgInByb2ZpbGVOYW1lIiA6ICJ3aGF0YXJlZmVycmV0cyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8zZjkyZWZiY2I1MTFiNzI2MzQ3NGUzYzBmODA3MjNhNmFiNjVmMzkwNjZjYWQ1MTE2YjA1ZTdhNjQxZDc0MDI0IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0"
+              ],
+              "fixedFrameTicks": 200
+            },
+            {
               "id": "young_dragon_helmet",
               "displayName": "Young Dragon Helmet",
               "frames": [
@@ -2640,7 +2648,15 @@
               "fixedFrameTicks": 200
             },
             {
-              "id": "primal_dragon",
+              "id": "high_class_archfiend_helmet",
+              "displayName": "High Class Archfiend Helmet",
+              "frames": [
+                "ewogICJ0aW1lc3RhbXAiIDogMTc5NjAwNTY2MjQ3MSwKICAicHJvZmlsZUlkIiA6ICIyODlmYmYwZGViMDU0MTI5YWZlYzBhMWQzMDBlOTgwYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJqb2hubnlsaWtlcGllMiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9mYTA4ODBhZmFlNGZhNjg2MDYzODdmZDZkMDRkZGViNTBkYjZlMzllYTk3ZDYyYzdjNjQyMWY4M2JmYjUyNDMwIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0"
+              ],
+              "fixedFrameTicks": 200
+            },
+            {
+              "id": "primal_dragon_helmet",
               "displayName": "Primal Dragon Helmet",
               "frames": [
                 "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzUyMDhiMGFiNGIwNWExMTE5ZjU5YTljZWEyNThiYThkY2JjNGYyNWU4OTM2NGIxZGExZWNjYzE0ZjBkMjI1MzAifX19"
@@ -3792,6 +3808,14 @@
               "fixedFrameTicks": 200
             },
             {
+              "id": "copper_golem_pet",
+              "displayName": "Copper Golem Pet",
+              "frames": [
+                "eyJ0aW1lc3RhbXAiOjE3OTYxNjc0Nzg1NDAsInByb2ZpbGVJZCI6ImViMzQ4NzY4MTJkNTRiNWE4YmRmYTBjZTRhZDA0M2QzIiwicHJvZmlsZU5hbWUiOiJSYXJlczUwMDAiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwczovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8zNjQwYzFlMDNiMWFmODE2MTUxZjI3Y2ZkNTMzNDQxNGIwY2JkMmZmZWFkNDhmM2RjMDNiYzE3N2UxODk0OGYyIn19fQ"
+              ],
+              "fixedFrameTicks": 200
+            },
+            {
               "id": "endermite_pet",
               "displayName": "Endermite Pet",
               "frames": [
@@ -3931,11 +3955,11 @@
           "id": "power_orb_beach_ball",
           "displayName": "Beach Ball Power Orb Skin",
           "tags": [
-            "power_orbs",
-            "radiant_power_orb",
             "mana_flux_power_orb",
             "overflux_power_orb",
-            "plasmaflux_power_orb"
+            "plasmaflux_power_orb",
+            "power_orbs",
+            "radiant_power_orb"
           ],
           "frames": [
             "ewogICJ0aW1lc3RhbXAiIDogMTcxOTM4MTU0NzI0MiwKICAicHJvZmlsZUlkIiA6ICJiYTBhMzYwZDM5ZDQ0N2JmOTNiZjBhMTU2ZDUzZTZjNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJMZW9sb3oxMDAiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzIzMjgzMjI5MmZkNzYxY2ViOWViY2FjOTU5NmFiZjBmOWQzMDQzMTVmMTVmY2JiMGIyYzNiZWNlY2RiZTY5OSIKICAgIH0KICB9Cn0",
@@ -3975,14 +3999,14 @@
           "fixedFrameTicks": 3
         },
         {
-          "id": "power_orb_bumball_machine",
+          "id": "power_orb_gumball_machine",
           "displayName": "Gumball Machine Power Orb Skin",
           "tags": [
-            "power_orbs",
-            "radiant_power_orb",
             "mana_flux_power_orb",
             "overflux_power_orb",
-            "plasmaflux_power_orb"
+            "plasmaflux_power_orb",
+            "power_orbs",
+            "radiant_power_orb"
           ],
           "variants": [
             {
@@ -4599,11 +4623,11 @@
           "id": "power_orb_campfire",
           "displayName": "Campfire Power Orb Skin",
           "tags": [
-            "power_orbs",
-            "radiant_power_orb",
             "mana_flux_power_orb",
             "overflux_power_orb",
-            "plasmaflux_power_orb"
+            "plasmaflux_power_orb",
+            "power_orbs",
+            "radiant_power_orb"
           ],
           "variants": [
             {
@@ -4957,11 +4981,11 @@
           "id": "power_orb_cherry_blossom",
           "displayName": "Cherry Blossom Power Orb Skin",
           "tags": [
-            "power_orbs",
-            "radiant_power_orb",
             "mana_flux_power_orb",
             "overflux_power_orb",
-            "plasmaflux_power_orb"
+            "plasmaflux_power_orb",
+            "power_orbs",
+            "radiant_power_orb"
           ],
           "frames": [
             "ewogICJ0aW1lc3RhbXAiIDogMTcxMTAwOTMyNTY1MSwKICAicHJvZmlsZUlkIiA6ICIzYTA3ZWJmNGI1NTA0ZjJiYTAxZTVhOGU5NmQxM2I0YSIsCiAgInByb2ZpbGVOYW1lIiA6ICJsZWxhc3lhIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzliNTQ0NmI4ZGYwZWEyMjRhMWFhMGNmNTI1MDQ1NWUyYTM5Y2JlNjEwMjIwNGEzNGQ5NThkY2E5ODg0YTVkZSIKICAgIH0KICB9Cn0",
@@ -5070,11 +5094,11 @@
           "id": "power_orb_floral",
           "displayName": "Floral Power Orb Skin",
           "tags": [
-            "power_orbs",
-            "radiant_power_orb",
             "mana_flux_power_orb",
             "overflux_power_orb",
-            "plasmaflux_power_orb"
+            "plasmaflux_power_orb",
+            "power_orbs",
+            "radiant_power_orb"
           ],
           "frames": [
             "ewogICJ0aW1lc3RhbXAiIDogMTc0MjM1NDAyNDgyNywKICAicHJvZmlsZUlkIiA6ICIxN2Q0ODA1ZDRmMTA0YTA5OWRiYzJmNzYzMDNjYmRkZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJnaWZ0bWV0b25uZXMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTg4YTY0YWE3ZThjZGZkNGVkZjBmYWQ1NmRjZTg0ZTUzNDViOTc1MjFkODgxNDg4NTMwNDhlZjI1OGM4ZDE2ZiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
@@ -5116,11 +5140,11 @@
           "id": "power_orb_gem",
           "displayName": "Gem Power Orb Skin",
           "tags": [
-            "power_orbs",
-            "radiant_power_orb",
             "mana_flux_power_orb",
             "overflux_power_orb",
-            "plasmaflux_power_orb"
+            "plasmaflux_power_orb",
+            "power_orbs",
+            "radiant_power_orb"
           ],
           "frames": [
             "ewogICJ0aW1lc3RhbXAiIDogMTczMjE1NzUzNDg0MiwKICAicHJvZmlsZUlkIiA6ICIzMjNiYjlkYzkwZWU0Nzk5YjUxYzE3NjRmZDRhNjI3OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJOcGllIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzMxMTU0MTViMmJiOTJjMDMwMjQ4MDFlMzE1N2ExYTNiYTZlODk1ZTIyNTQ0YWQ0NmE5Zjk3NThhMDhmZDE4MDQiCiAgICB9CiAgfQp9",
@@ -5207,11 +5231,11 @@
           "id": "power_orb_glistening_melon",
           "displayName": "Glistening Melon Power Orb Skin",
           "tags": [
-            "power_orbs",
-            "radiant_power_orb",
             "mana_flux_power_orb",
             "overflux_power_orb",
-            "plasmaflux_power_orb"
+            "plasmaflux_power_orb",
+            "power_orbs",
+            "radiant_power_orb"
           ],
           "frames": [
             "ewogICJ0aW1lc3RhbXAiIDogMTY3ODM3MDYxOTg1MywKICAicHJvZmlsZUlkIiA6ICJjYTU4NzNhYmY0Y2U0YWUxODAxZmVmODgzNjhlMWExNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJEZXRocm9uZXMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjZmYmFjYzY5OTgxMmZlMjQ5NDZmNzZkZmE1ZGE0OTA5YzFmNzEwMGJiYmM3MWRmYWQ5N2NkNDI5MzQwYjJhNiIKICAgIH0KICB9Cn0",
@@ -5253,11 +5277,11 @@
           "id": "power_orb_glowing_grape",
           "displayName": "Glowing Grape Power Orb Skin",
           "tags": [
-            "power_orbs",
-            "radiant_power_orb",
             "mana_flux_power_orb",
             "overflux_power_orb",
-            "plasmaflux_power_orb"
+            "plasmaflux_power_orb",
+            "power_orbs",
+            "radiant_power_orb"
           ],
           "frames": [
             "ewogICJ0aW1lc3RhbXAiIDogMTY3ODM2OTg1NDg0NywKICAicHJvZmlsZUlkIiA6ICJjNTZlMjI0MmNiZWY0MWE2ODdlMzI2MGRjMGNmOTM2MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJMSlI3MzEwMCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9mMjY5ZGVjMWQzNTg0MTA3NTAxY2M0NzY3MDlhZDJmNmVhZjI1NzAyZDI2MDViZmQ0OTVlYWM0ODM4M2NhNjdjIgogICAgfQogIH0KfQ",
@@ -5299,11 +5323,11 @@
           "id": "power_orb_golden_apple",
           "displayName": "Golden Apple Power Orb Skin",
           "tags": [
-            "power_orbs",
-            "radiant_power_orb",
             "mana_flux_power_orb",
             "overflux_power_orb",
-            "plasmaflux_power_orb"
+            "plasmaflux_power_orb",
+            "power_orbs",
+            "radiant_power_orb"
           ],
           "frames": [
             "ewogICJ0aW1lc3RhbXAiIDogMTY3ODM2NDYwMTc4NywKICAicHJvZmlsZUlkIiA6ICIyMzFmNmU0NWQ3YTc0ZTFlYWU3NGFhMWU5NmZlNDVlMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJXaW5zdHJlYWtlcnMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTkxNjJjOGZkYWIxMGRmOTRhNjJjOGNjZTYxMGM2NzA2NWVlMDdjZWM1YzQ3NDQ0MGYwY2ZhZTdmOTRiMzNjOCIKICAgIH0KICB9Cn0",
@@ -5345,11 +5369,11 @@
           "id": "power_orb_golden_turtle_egg",
           "displayName": "Golden Turtle Egg Power Orb Skin",
           "tags": [
-            "power_orbs",
-            "radiant_power_orb",
             "mana_flux_power_orb",
             "overflux_power_orb",
-            "plasmaflux_power_orb"
+            "plasmaflux_power_orb",
+            "power_orbs",
+            "radiant_power_orb"
           ],
           "frames": [
             "ewogICJ0aW1lc3RhbXAiIDogMTY5MzU3MzQ1MDAwNCwKICAicHJvZmlsZUlkIiA6ICIwZjlmYzU0MDQxZjk0NzEyOWQxYmEzODg1YmQ3N2M4NyIsCiAgInByb2ZpbGVOYW1lIiA6ICI4MTE5NGJheiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS85Y2EyNjIwOTYxMTgxNmM0N2RhZGMyZDViYzU1YzM4MWE2YTk1ZWYyMGMzMjFlNjNiNjE0YzczYTM1NDA0NmMzIgogICAgfQogIH0KfQ",
@@ -5395,11 +5419,11 @@
           "id": "power_orb_ice_cream_cone",
           "displayName": "Ice Cream Cone Power Orb Skin",
           "tags": [
-            "power_orbs",
-            "radiant_power_orb",
             "mana_flux_power_orb",
             "overflux_power_orb",
-            "plasmaflux_power_orb"
+            "plasmaflux_power_orb",
+            "power_orbs",
+            "radiant_power_orb"
           ],
           "variants": [
             {
@@ -5552,11 +5576,11 @@
           "id": "power_orb_magic_cube",
           "displayName": "Magic Cube Power Orb Skin",
           "tags": [
-            "power_orbs",
-            "radiant_power_orb",
             "mana_flux_power_orb",
             "overflux_power_orb",
-            "plasmaflux_power_orb"
+            "plasmaflux_power_orb",
+            "power_orbs",
+            "radiant_power_orb"
           ],
           "frames": [
             "ewogICJ0aW1lc3RhbXAiIDogMTY5NjI1OTkzMTU1NCwKICAicHJvZmlsZUlkIiA6ICJmZjQ3NzI5YmQwZDI0YWYwOThiMTFjMGE3ZTFiMGVlZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJtYXRzY2FuIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzgzODEwMGU4MTUxYjQwMzM5MTg5MzViNmRkMDBmMDcwOWEzZmE4MTY3ZDRjMmVjYmE1OWVmNDE3MjcwMzFiYyIKICAgIH0KICB9Cn0",
@@ -5675,11 +5699,11 @@
           "id": "power_orb_moon_blossom",
           "displayName": "Moon Blossom Power Orb Skin",
           "tags": [
-            "power_orbs",
-            "radiant_power_orb",
             "mana_flux_power_orb",
             "overflux_power_orb",
-            "plasmaflux_power_orb"
+            "plasmaflux_power_orb",
+            "power_orbs",
+            "radiant_power_orb"
           ],
           "frames": [
             "ewogICJ0aW1lc3RhbXAiIDogMTc3MzgzNDYyMzU4MCwKICAicHJvZmlsZUlkIiA6ICJjYmNkNDQzZGE1NTI0OGU3ODM3NWNmZjYwMmQzZWI0NyIsCiAgInByb2ZpbGVOYW1lIiA6ICJPX1JlaSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hNzdlYjZlZDNmNTU3ZTM1Nzg4ZWI1NDg1NjBjMTY5MTZhYzgwMGQ1NzVkYWI2MjcwNjQ5MzgzNzUzYzYzMTRlIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0",
@@ -5794,11 +5818,11 @@
           "id": "power_orb_mystic_moon",
           "displayName": "Mystic Moon Power Orb Skin",
           "tags": [
-            "power_orbs",
-            "radiant_power_orb",
             "mana_flux_power_orb",
             "overflux_power_orb",
-            "plasmaflux_power_orb"
+            "plasmaflux_power_orb",
+            "power_orbs",
+            "radiant_power_orb"
           ],
           "variants": [
             {
@@ -5885,11 +5909,11 @@
           "id": "power_orb_phone_booth",
           "displayName": "Phone Booth Power Orb Skin",
           "tags": [
-            "power_orbs",
-            "radiant_power_orb",
             "mana_flux_power_orb",
             "overflux_power_orb",
-            "plasmaflux_power_orb"
+            "plasmaflux_power_orb",
+            "power_orbs",
+            "radiant_power_orb"
           ],
           "variants": [
             {
@@ -6528,11 +6552,11 @@
           "id": "power_orb_pirate_bomb",
           "displayName": "Pirate Bomb Power Orb Skin",
           "tags": [
-            "power_orbs",
-            "radiant_power_orb",
             "mana_flux_power_orb",
             "overflux_power_orb",
-            "plasmaflux_power_orb"
+            "plasmaflux_power_orb",
+            "power_orbs",
+            "radiant_power_orb"
           ],
           "frames": [
             "ewogICJ0aW1lc3RhbXAiIDogMTY4OTI3MzMxNzg1MSwKICAicHJvZmlsZUlkIiA6ICJhZmExOTJmZTFhODY0N2FiOTQ4MzM4ZDY5OTg4ZWNkOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJpX2FtX2Ffc3F1aWRfa2lkIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzE4ZDZhMWE4MzE5MzEwZDJlYTdkOTlkM2RlY2EyYjI3NDllNjgxNjhjMmMwNmYwZjFkMzhhODA5OWY4ZjliZTQiCiAgICB9CiAgfQp9",
@@ -6578,11 +6602,11 @@
           "id": "power_orb_polar",
           "displayName": "Polar Power Orb Skin",
           "tags": [
-            "power_orbs",
-            "radiant_power_orb",
             "mana_flux_power_orb",
             "overflux_power_orb",
-            "plasmaflux_power_orb"
+            "plasmaflux_power_orb",
+            "power_orbs",
+            "radiant_power_orb"
           ],
           "variants": [
             {
@@ -6677,11 +6701,11 @@
           "id": "power_orb_pumpkin",
           "displayName": "Pumpkin Power Orb Skin",
           "tags": [
-            "power_orbs",
-            "radiant_power_orb",
             "mana_flux_power_orb",
             "overflux_power_orb",
-            "plasmaflux_power_orb"
+            "plasmaflux_power_orb",
+            "power_orbs",
+            "radiant_power_orb"
           ],
           "variants": [
             {
@@ -6826,11 +6850,11 @@
           "id": "skyblock_power_orbs",
           "displayName": "Skyblock Power Orbs",
           "tags": [
-            "power_orbs",
-            "radiant_power_orb",
             "mana_flux_power_orb",
             "overflux_power_orb",
-            "plasmaflux_power_orb"
+            "plasmaflux_power_orb",
+            "power_orbs",
+            "radiant_power_orb"
           ],
           "variants": [
             {
@@ -6869,7 +6893,7 @@
         },
         {
           "id": "umbrella_blood_moon_fishing_deployable",
-          "displayName": "Blood Moon Fishing Deplayable Skin",
+          "displayName": "Blood Moon Fishing Deployable Skin",
           "tags": [
             "umbrella"
           ],

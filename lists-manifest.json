@@ -3,27 +3,27 @@
   "lists": [
     {
       "id": "hypixel_skyblock_helmet_skins",
-      "version": "3.0.1",
-      "path": "skin-lists/hypixel_skyblock_helmet_skins/3.0.1/hypixel_skyblock_helmet_skins.json",
-      "sha256": "f33789a55abf226f4f919c0b364f7e79f257dfd6b788a9eae47a9bb49a01c583"
+      "version": "3.1.0",
+      "path": "skin-lists/hypixel_skyblock_helmet_skins/3.1.0/hypixel_skyblock_helmet_skins.json",
+      "sha256": "3b18dee86e30aab6a87ed538248ca4c27fbd7184db5dda01300644c71cfeae22"
     },
     {
       "id": "hypixel_skyblock_pet_skins",
-      "version": "3.0.0",
-      "path": "skin-lists/hypixel_skyblock_pet_skins/3.0.0/hypixel_skyblock_pet_skins.json",
-      "sha256": "aca32d503489ae2ceb6dd70e5eb4fa163797fdbee032f0580b61e5a897b0fb68"
+      "version": "3.1.0",
+      "path": "skin-lists/hypixel_skyblock_pet_skins/3.1.0/hypixel_skyblock_pet_skins.json",
+      "sha256": "824a9dc8e728ec8a23e8f2a05699c3b3b9798dae0bd72975b0c5f4e19b35ba2b"
     },
     {
       "id": "hypixel_skyblock_miscellaneous",
-      "version": "3.0.0",
-      "path": "skin-lists/hypixel_skyblock_miscellaneous/3.0.0/hypixel_skyblock_miscellaneous.json",
-      "sha256": "47e7e63a03cbb82f8f04a7acbc3a9c43bc3e4e23e5ceb8d97c7e5994e5032265"
+      "version": "3.1.0",
+      "path": "skin-lists/hypixel_skyblock_miscellaneous/3.1.0/hypixel_skyblock_miscellaneous.json",
+      "sha256": "ccf78567b5b5d2be9b39eff4af710e152307e98fb42cc77ac81e0746faf27387"
     },
     {
       "id": "hypixel_skyblock_dyes",
-      "version": "3.0.0",
-      "path": "dye-lists/hypixel_skyblock_dyes/3.0.0/hypixel_skyblock_dyes.json",
-      "sha256": "ce0b9a8d19d563b2add90439fd72a1391d0fdb347c4366b0fbc4ee3aac994953"
+      "version": "3.1.0",
+      "path": "dye-lists/hypixel_skyblock_dyes/3.1.0/hypixel_skyblock_dyes.json",
+      "sha256": "2faf77cc7f07c8a78c2e6182633fa72a52281ccaba895ab5f1c2e42cd0db4f1c"
     },
     {
       "id": "minecraft_vanilla_heads",
@@ -39,27 +39,27 @@
     },
     {
       "id": "somanystyles_dyes",
-      "version": "4.0.0",
-      "path": "dye-lists/somanystyles_dyes/4.0.0/somanystyles_dyes.json",
-      "sha256": "71b4a1a835cde438bc788734ca8aeaf02c724288f4288e5e8a8452d5b7deddb6"
+      "version": "4.1.0",
+      "path": "dye-lists/somanystyles_dyes/4.1.0/somanystyles_dyes.json",
+      "sha256": "84fc434b102e6700af601631ff810a9ed57b28727f0fb20e8465e86b86016196"
     },
     {
       "id": "minecraft_official_capes",
-      "version": "3.0.0",
-      "path": "cape-lists/minecraft_official_capes/3.0.0/minecraft_official_capes.json",
-      "sha256": "10511f84d15f1455365efc82284f01131059206d2a04afad098ac1f1e42b58d8"
+      "version": "3.1.0",
+      "path": "cape-lists/minecraft_official_capes/3.1.0/minecraft_official_capes.json",
+      "sha256": "ea16f3cfcaec29f62a202293c5766f071ce119099150b29fca07146eec4fb78d"
     },
     {
       "id": "somanystyles_capes",
-      "version": "3.0.0",
-      "path": "cape-lists/somanystyles_capes/3.0.0/somanystyles_capes.json",
-      "sha256": "cd45d331d8e4eb56f1b722a219a851705a93069cac508161edd9703af17afc6f"
+      "version": "3.1.0",
+      "path": "cape-lists/somanystyles_capes/3.1.0/somanystyles_capes.json",
+      "sha256": "8dcf44f7f39fdb8b136c14505cb604118423b0f9bbca07163a298fb0e48849ea"
     },
     {
       "id": "somanystyles_wings",
-      "version": "3.0.0",
-      "path": "wing-lists/somanystyles_wings/3.0.0/somanystyles_wings.json",
-      "sha256": "27febd5ad2e6778a22bf6f7c94081536519198d770906422dc68e910cdc79481"
+      "version": "3.1.0",
+      "path": "wing-lists/somanystyles_wings/3.1.0/somanystyles_wings.json",
+      "sha256": "bdb6c05b58de271e6088b53b3030dc439eb34a430aa1bbaa494fd0ebc9e69152"
     }
   ]
 }

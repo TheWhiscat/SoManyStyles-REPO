@@ -1,8 +1,8 @@
 {
   "metadata": {
     "name": "SoManyStyles Dyes",
-    "version": "3.0.3",
-    "lastUpdated": "2026-11-08",
+    "version": "4.1.0",
+    "lastUpdated": "2026-12-02",
     "status": "Contains 5 dyes",
     "patchNotes": "Last added: Candle Light dye"
   },
@@ -53,6 +53,7 @@
         "#FFAA39",
         "#F99A2D"
       ],
+      "loopType": "FORWARD",
       "frameTicks": [
         8,
         3,
@@ -95,7 +96,6 @@
         8,
         5
       ],
-      "loopType": "FORWARD",
       "tags": [
         "SMS"
       ]
@@ -154,6 +154,7 @@
         "#C4A7DB",
         "#D0A4D8"
       ],
+      "loopType": "FORWARD",
       "frameTicks": [
         10,
         8,
@@ -204,7 +205,6 @@
         8,
         10
       ],
-      "loopType": "FORWARD",
       "tags": [
         "SMS"
       ]
@@ -255,6 +255,7 @@
         "#3287E6",
         "#3489E8"
       ],
+      "loopType": "FORWARD",
       "frameTicks": [
         12,
         10,
@@ -297,7 +298,6 @@
         10,
         12
       ],
-      "loopType": "FORWARD",
       "tags": [
         "SMS"
       ]
@@ -332,6 +332,7 @@
         "#EA205D",
         "#EB215F"
       ],
+      "loopType": "FORWARD",
       "frameTicks": [
         10,
         8,
@@ -358,14 +359,13 @@
         12,
         10
       ],
-      "loopType": "FORWARD",
       "tags": [
         "SMS"
       ]
     },
     {
       "id": "snowy",
-      "displayName": "Snowy 1 Dye",
+      "displayName": "Snowy Dye",
       "effect": "sms_special_snow_dye_effect",
       "colors": [
         "#F2F8FF",
@@ -417,6 +417,7 @@
         "#FAFDFF",
         "#F5FAFF"
       ],
+      "loopType": "FORWARD",
       "frameTicks": [
         14,
         10,
@@ -467,7 +468,6 @@
         8,
         14
       ],
-      "loopType": "FORWARD",
       "tags": [
         "SMS"
       ]
