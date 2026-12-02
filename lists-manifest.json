@@ -3,9 +3,9 @@
   "lists": [
     {
       "id": "hypixel_skyblock_helmet_skins",
-      "version": "3.1.0",
-      "path": "skin-lists/hypixel_skyblock_helmet_skins/3.1.0/hypixel_skyblock_helmet_skins.json",
-      "sha256": "3b18dee86e30aab6a87ed538248ca4c27fbd7184db5dda01300644c71cfeae22"
+      "version": "3.1.1",
+      "path": "skin-lists/hypixel_skyblock_helmet_skins/3.1.1/hypixel_skyblock_helmet_skins.json",
+      "sha256": "d5fddc7031599115b41e94d7d2394f46ca6bd7555d788a854b760f4981733f6c"
     },
     {
       "id": "hypixel_skyblock_pet_skins",
