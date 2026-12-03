@@ -1,10 +1,10 @@
 {
   "metadata": {
     "name": "Hypixel SkyBlock Pet Skins",
-    "version": "3.0.0",
-    "lastUpdated": "2026-11-08",
-    "status": "Contains 182 skins with 1140 variants",
-    "patchNotes": "Last added: Fallen King Skeleton Pet skin"
+    "version": "3.2.0",
+    "lastUpdated": "2026-12-04",
+    "status": "Contains 189 skins with 1218 variants",
+    "patchNotes": "Added: Petal Orchid Mantis Pet Skin"
   },
   "entries": [
     {
@@ -12216,6 +12216,175 @@
       ]
     },
     {
+      "id": "hedgehog_pet_fairy",
+      "displayName": "Fairy Hedgehog Pet Skin",
+      "tags": [
+        "hedgehog_pet"
+      ],
+      "variants": [
+        {
+          "id": "dark_black",
+          "displayName": "Dark Black",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMjkyODY2MTMsInByb2ZpbGVJZCI6ImIzZGY3ZWU0NGE2NzQwNTNhZWM5OWI5MWQwZmE2NGY2IiwicHJvZmlsZU5hbWUiOiJHZWxkRXplbCIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2UyOTkxMjgyNmZjNTg4MTJmN2JkZjFhZDZhZTNlMDA5YWI0YTMyZTQzNTE4ODcwMjRmY2MzMTUwMGVmMzI4ODIiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "dark_blue",
+          "displayName": "Dark Blue",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMjk1MDQ2NTksInByb2ZpbGVJZCI6IjM4NjZlOTUyYjFlYTQzYTg4YTc0YjU3MDFkNWNhMDA1IiwicHJvZmlsZU5hbWUiOiJGYWtlTWFybG93Iiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cHM6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGI4MmE3YmE4NWM3OGNhN2U1NzZjZjM3M2YwNGY0ZDkyYmMxYmMzNDE1NGU5YWIxY2E5ODRlYmU4ODUzMzFkNSIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "dark_green",
+          "displayName": "Dark Green",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMjk1MDc2MDksInByb2ZpbGVJZCI6ImVkMDI0NWNjZmNiMDQ0Mzg5NWYwYTNiYWM2YzVhMWNjIiwicHJvZmlsZU5hbWUiOiJzcGlmZnRvcGlhNCIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg0Y2JmMzlkMGFhOTljMWQ3NTY3MTU1ZjQzZTA3MDViMjA4MTYwNTRhOWI4OTcxNTIwNjg2YzNlZGZiMTQ2ODUiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "dark_magenta",
+          "displayName": "Dark Magenta",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMjkzMzM4MjksInByb2ZpbGVJZCI6ImMyZDMyNTU3YmFmNzQ2Zjc4ODIyMWVjMzkxZjFmODU4IiwicHJvZmlsZU5hbWUiOiJMb3JlbVFBUSIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzEyOWUzZDE3NDJmYzZmNzM1ODliMjY0Mjg3ODUyMGUyMzU0ODA2OTE0YzYwNThlMzgwYTI0ZGRiY2Y2MmY3ZTUiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "dark_orange",
+          "displayName": "Dark Orange",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMjkzNTI2OTYsInByb2ZpbGVJZCI6IjkyMjU0MGUxNGNmMjQ0MjdiYTFiZmM5OTc1ZWY0ZDRiIiwicHJvZmlsZU5hbWUiOiJfRmxhbnR5XyIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzEzYmVjMGQ4MDIwNDQxOTdjZDU2NDM3YWExN2EwNzJjN2U0YTEzZDJhNzI2ZTU4NjI1Y2MwMTU5MDM3M2RhMWQiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "dark_pink",
+          "displayName": "Dark Pink",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMjkzNzI2MzMsInByb2ZpbGVJZCI6ImY4MmY1NDUwMjNkMDQxMWRiZWVjNThhYjhjYmUxM2M3IiwicHJvZmlsZU5hbWUiOiJSZXNwb25kZW50cyIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2VmOThkMTYzZTI2OGEwM2Y2MTEyY2NhMDAxNzhmODA0YTJmMTg2OGI2NmU4N2ExYWVmODUyMDcyNTgwNjdlNDAiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "dark_purple",
+          "displayName": "Dark Purple",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMjkzOTQ2OTMsInByb2ZpbGVJZCI6ImUzNmUxYWU3NjU0YTQ1N2FiMzExMGMwNjU5YzE2OWQyIiwicHJvZmlsZU5hbWUiOiJjbG9tcCIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2I0NWNlZTVmYjI4ODQwZTIyMDE3M2Y0NWFmMTcwOTU5MjY1ZTJlNGMyMjRlZmFiM2I5MjBkNDg5ZWE3MmM0YWMiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "dark_red",
+          "displayName": "Dark Red",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMjk0MTU2NzUsInByb2ZpbGVJZCI6IjU4MDBmMjM1ZDJiNDQwNzk5NzFlMzdkOGY2ZjQ5NzZmIiwicHJvZmlsZU5hbWUiOiJYZW55cmlhIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cHM6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTNlNDExMGRjYTVjMmU5ZWIwZmFkOTRhYTM4NmJlZTRlMjRlOTA2ZGQ5ZWU1YWY5OWRmZjIwMjUwNjc2YzZiZCIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "dark_teal",
+          "displayName": "Dark Teal",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMjk0MzY3ODQsInByb2ZpbGVJZCI6ImRjMDkyMDgxMzZkODRjZjk5YjAzMWYwYjU3Mzg5N2Y1IiwicHJvZmlsZU5hbWUiOiJLRUlUSF8wMzAyIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cHM6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTQ1NmM5MmMxZWYwNjU3Mzk5NmE0OGRkNzUyZTM3NWU4YjY1ZDFlZmE1MmEzZmIyNDY3MWY4Njc2M2Y4NjAzZiIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "dark_yellow",
+          "displayName": "Dark Yellow",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMjk1NjA2NTksInByb2ZpbGVJZCI6ImNjYzE0YzZkNTAwMTQyMGZiYzFiOTIxMzZjYmY5ZTgxIiwicHJvZmlsZU5hbWUiOiJab25lX1gwODE1Iiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cHM6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzFhNmNiNDdlYzJhYmY5ZDJkOGUzY2RiNjcxZWIzODFkNDM2N2QwYzk0NzM4OGQ4YjQyM2UyZDc4Yjk5MDljOCIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "light_black",
+          "displayName": "Light Black",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMjk0Nzg3NjEsInByb2ZpbGVJZCI6IjUzMTA3Y2E3N2UyNDQ1MDFhMWZlYzc3NTJkOWMwYmUxIiwicHJvZmlsZU5hbWUiOiJJX1ozdDRfSSIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2QxMTU2ZDIzZDdhNmU1NjZjMmZjZmViZTQ0MjE2ZTRmNWYzMTI1MWMzZDYzNjEwZDMzMGMyZjYzNjc4ZjkwNWQiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "light_blue",
+          "displayName": "Light Blue",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMjk0OTg2OTMsInByb2ZpbGVJZCI6IjkxZjA0ZmU5MGYzNjQzYjU4ZjIwZTMzNzVmODZkMzllIiwicHJvZmlsZU5hbWUiOiJTdG9ybVN0b3JteSIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2I4MmI1OTlhOTI4NmZlZTEyMWE2MjZiYzdkZTc0ZTg2MmMzZmQzMDU3ZTkxYjE3MmZlMWUzNjdlMWQyZjAzNCIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "light_green",
+          "displayName": "Light Green",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMjk1MTk2NTgsInByb2ZpbGVJZCI6IjI4ZDJkMWZkMTI0ZjQ0YzI4ZjFkODA0Njg0YWQ5MDZkIiwicHJvZmlsZU5hbWUiOiJzcGlmZnRvcGlhNyIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2NmNjAyZDVmZGZhOTIwMGI2NzA2NDcyMTE4ODJiOWE3Y2E5ZmQzOGExNzM0YWFhMjcwMzhhMWQ1NmNhZWI3YjkiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "light_magenta",
+          "displayName": "Light Magenta",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMjk1OTQ3ODgsInByb2ZpbGVJZCI6IjE5NzRlYjljNTk2NjQxNzc5MzE3NDVkMWYyYjBhNTI0IiwicHJvZmlsZU5hbWUiOiJhY3Rpb24zNiIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2Y3ZmIwMDhmODBiYWRjMWU0OWY1MDMxMDMwOTkwYmY4Y2RiZjMwNjE5ZjE3MzJhZWVhNTUyNzVkZmQ4MmMwZDIiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "light_orange",
+          "displayName": "Light Orange",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMjk1OTkxMDEsInByb2ZpbGVJZCI6IjUxMDBkZmZkMjQ0MjQzYjQ4ZDEyZWRlNWQyODEzOTZlIiwicHJvZmlsZU5hbWUiOiJFbGVjdHJvbmljU2V4Iiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cHM6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjgyMjRlOGM1M2ZjMDAyYzkyZDI3NzcwNDI0ZmE4NzhlZGFmY2Y0NWJlMDgxMGE4MTc5MDEyNjRjN2ZiZGYyNiIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "light_pink",
+          "displayName": "Light Pink",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMjk2MDQxMzAsInByb2ZpbGVJZCI6ImUzOTY4NzgyNTBlYzQyYWQ5YWZlMmM0MTFiMzg2MWJjIiwicHJvZmlsZU5hbWUiOiJlY2xpcHNlaXNvZmZsaW5lIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cHM6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWY0ODdhZjAxYjcwMmNkODYyMzRiMDVhOTVlMTYyYmEwYzllNmJlMDg4Y2Q4OTE2NGNlNjE3MjgwN2M0Y2U0MyIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "light_purple",
+          "displayName": "Light Purple",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMjk4MDQ5OTUsInByb2ZpbGVJZCI6ImRjMDkyMDgxMzZkODRjZjk5YjAzMWYwYjU3Mzg5N2Y1IiwicHJvZmlsZU5hbWUiOiJLRUlUSF8wMzAyIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cHM6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWNlYmEzNWFhM2QxOWNmM2QzN2UxYjhjNjcxZWM1MDJlNDM3NGRlMDNkZWI4NWEwZTFkODU1YWMzZTdmODBlZSIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "light_red",
+          "displayName": "Light Red",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMjk3OTM1MDYsInByb2ZpbGVJZCI6IjY2ZGZjMWY1NGU1NTRlNmY4MmM1MDlmMzU1MmJhOTBkIiwicHJvZmlsZU5hbWUiOiJadWFyaWciLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwczovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS85M2ZhNGJkMTU2ZmI4ZmNmNjhmOGQxOWRmYzBlMmU3M2E3YzJlMDkwMTMzOWE3YjYzMGQxNjM4ODg3ZDM3ZDUwIiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "light_teal",
+          "displayName": "Light Teal",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMjk2MjA4MDksInByb2ZpbGVJZCI6IjIyMzUzMDUxNmNlNzQ1NWI4OTU2YWE3Y2ZhOTUyMDRjIiwicHJvZmlsZU5hbWUiOiJTaGVrZWx3aXR6Iiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cHM6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjZmNDYzMzE1NDY1MGMzNDY3YTNmZGFjMWY4NWE2NGEwN2U5OTU0YTFmODBlYzVlN2I3ODJjOTMxNmQ5ZDU4NyIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "light_yellow",
+          "displayName": "Light Yellow",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMjk2MjQ5ODcsInByb2ZpbGVJZCI6IjA0NmNiYmJjMTI1YjQxOWZhODQ2NjU5NDQwZTAyNzdiIiwicHJvZmlsZU5hbWUiOiJUaGVDdXJpb3VzTWluZXIiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwczovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS85NWRhZjQyNDk3ZmRjZDQwN2FkOTFmZDU2MGYzOTM0MGY5ZDMyZmVjNjBlN2UyMjRkYTkwMTQxYjM4YzJiZGE1IiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0"
+          ],
+          "fixedFrameTicks": 200
+        }
+      ]
+    },
+    {
       "id": "hermit_crab_pet_canned",
       "displayName": "Canned Hermit Crab Pet Skin",
       "tags": [
@@ -14970,6 +15139,31 @@
       ]
     },
     {
+      "id": "mooshroom_cow_pet_tundra",
+      "displayName": "Tundra Mooshroom Cow Pet Skin",
+      "tags": [
+        "mooshroom_cow_pet"
+      ],
+      "variants": [
+        {
+          "id": "day",
+          "displayName": "Day",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMjkwOTYxMTUsInByb2ZpbGVJZCI6IjQxY2U5OGYwOWUzNTQ0ZWNiMThlNjBhOGU4MTI4YTI4IiwicHJvZmlsZU5hbWUiOiJNb25zdGVySGl0Iiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cHM6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDEyODU0ZjcxODc2M2U1YTk0YjBlNGI1OWU1YTg4MWMzYjdhYWRjYTBjMjc4YmM0MDdlNjcyYTNmZjA1ZjBhMyIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "night",
+          "displayName": "Night",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMjg0MzA4NTUsInByb2ZpbGVJZCI6ImRjMDkyMDgxMzZkODRjZjk5YjAzMWYwYjU3Mzg5N2Y1IiwicHJvZmlsZU5hbWUiOiJLRUlUSF8wMzAyIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cHM6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDJmNGIzZTQ2YTFiNmU1Mzk2ODRkMTlhNmQ2YzRkYTg1YTkyY2YzMTFiMDJhYzQzZmMyODIwMzQ5YjZiODcwZSIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        }
+      ]
+    },
+    {
       "id": "ocelot_pet",
       "displayName": "Ocelot Pet Skin",
       "tags": [
@@ -15057,6 +15251,183 @@
             2,
             2
           ]
+        }
+      ]
+    },
+    {
+      "id": "orchid_mantis_pet_petal",
+      "displayName": "Petal Orchid Mantis Pet Skin",
+      "tags": [
+        "orchid_mantis_pet"
+      ],
+      "variants": [
+        {
+          "id": "green_aqua",
+          "displayName": "Green Aqua",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTYyNjU0NTcwMjcsInByb2ZpbGVJZCI6IjQ0NjAyNTdjZTcxMTQzNDVhMDYzMGQyODM1ZjczNzEwIiwicHJvZmlsZU5hbWUiOiJNYWxlZGljdF9ZVCIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzMzZTY4MTU3YmFhYzIzYWI4YjNiM2FiOTg3NDgzMzBiYjIzMmI2YjYwYWNjZjAzMWFjNDgxNmU1MDAzYTVhNjIiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "green_black",
+          "displayName": "Green Black",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTYyNjU0NTkyODQsInByb2ZpbGVJZCI6ImFkMTZkZTA4NDI0MzQyMWNiNDgyMWE1N2E2MzNkYTRiIiwicHJvZmlsZU5hbWUiOiJpRHVja2xpbnF6Iiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cHM6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmVmMzZiNDI0ZmJmMzk2MTZmNzlhYzZhMzk4YTY3YWIzOGNhNjIxNjhiMGNkZDI0OTFiMTkzMTkxYjhlOTVhOSIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "green_blue",
+          "displayName": "Green Blue",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTYyNjU0NTk0MDYsInByb2ZpbGVJZCI6IjIwNmUxZmRiMjljOTQ0ZjE5NDk5ODg3MDA1NDEwZDY3IiwicHJvZmlsZU5hbWUiOiJoNHlsMzMiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwczovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS82ODJmOWNiYTlhYzE5NTZmMDJkYjcwMjZlMWQ2ZGU1ZDhjNDBkMmVhYjAxNTQ4YzA1ODliNDMwMmYwOGVhNGI2IiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "green_hot_pink",
+          "displayName": "Green Hot Pink",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTYyNjU0ODcxMTQsInByb2ZpbGVJZCI6IjkxZjA0ZmU5MGYzNjQzYjU4ZjIwZTMzNzVmODZkMzllIiwicHJvZmlsZU5hbWUiOiJTdG9ybVN0b3JteSIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzNlM2RjNjJlZDVlYTIxZDIxNjg4NzdmOWIwM2ZiZWI1NTgwMGIzNTI3M2FhZDIzYWY0NWRmNTgyNGVkNWI0NGEiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "green_light_green",
+          "displayName": "Green Light Green",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTYyNjU0NTczMzYsInByb2ZpbGVJZCI6ImM1MjdlYjVlNDUwMTQ1NGRhZDAyOGYzZDQzZmRkZWI2IiwicHJvZmlsZU5hbWUiOiJDYWxsQmFkIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cHM6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzU2MjFhM2RmMzhlMWU3YTk2ODBlOTBlOTFkMzk2YzE0MTNiODNkOTJjNmFmN2I3NmU2MjgwMWFiOTY0NTRlYiIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "green_light_pink",
+          "displayName": "Green Light Pink",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTYyNjU0NjExMDksInByb2ZpbGVJZCI6ImFiM2Q1ODAyNWQ5YzQ1NzI4M2Q1MWVhNzBhNjg3ZTU2IiwicHJvZmlsZU5hbWUiOiJsdWN5X2ludGhlc2t5XyIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzI2NzA2ODMxMGNlMzhjMGRjNjdiZmM2ZWVjYzUzYzk1MzFlZDI3MTg4ZTQ5NWI0NDBlMDZmOTFlNDlmOWIyNzYiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "green_purple",
+          "displayName": "Green Purple",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTYyNjU0NTkyODQsInByb2ZpbGVJZCI6IjQ5OGNhNzZkZjA4MzQ3OGY4ZjQ2N2M4ZjU5NDAyOTUyIiwicHJvZmlsZU5hbWUiOiJHdWx0cm8iLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwczovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8zMGVhYmNlMzBjNzkxYmI5MGFhM2ZiZWE2NTE4NmMwMDdkMTI2NDUyNGY4NTUyMjE2NTYzMmEzNDFmMDcxZGU1IiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "pink_aqua",
+          "displayName": "Pink Aqua",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTYyNjU0NTUzMTMsInByb2ZpbGVJZCI6ImZkMmVkMzMzMjQyOTRlOGY5ZWVkY2I3ZGExYmI3OWRlIiwicHJvZmlsZU5hbWUiOiJkcmFtYWdnIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cHM6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzFjNWIzZjdjMzI5MGRkYjU1N2MyOWU2ZjM4M2FiMWFlZGIzNDg1M2Q1MzlhMjk5ZTJmYmRmZjNlMWQzODVhMSIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "pink_black",
+          "displayName": "Pink Black",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTYyNjU0NTczMzEsInByb2ZpbGVJZCI6ImQ4NjBjYmJhYzQ2ODQ4OGM5YjgxNjcwZWNmNDk4ZGYxIiwicHJvZmlsZU5hbWUiOiJDb2FzdGxpbmVDcmVhIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cHM6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjI5ZGJkODU3Mzc4MjNhMzU5NzRjYjIyNGYyNDdiNjYzMzJmMmQzZTZlNjc3NzMyOTZlNjM0ZmQ2MGJhODRjMiIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "pink_blue",
+          "displayName": "Pink Blue",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTYyNjU0NTQ2MzcsInByb2ZpbGVJZCI6IjE3M2RlMzFmMjM4MTRjNjViNWZlYzIxMDJiYjFmMTE1IiwicHJvZmlsZU5hbWUiOiJCSVROVyIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzMyYTIwMDVlMWNmZDY5NGMzYTQ2MzA5YjllYjQ0MTJjY2MxMGMzY2Y4NzA2NjY2MDA5ZjdiNmIwYmExMDMwNTciLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "pink_hot_pink",
+          "displayName": "Pink Hot Pink",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTYyNjU0NTY3MjMsInByb2ZpbGVJZCI6IjExMzQ5MDExNTdlMTRjODQ5MTVhM2MwZjczZGZjMzQ1IiwicHJvZmlsZU5hbWUiOiJab2xlZWV5Iiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cHM6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTczZTQxOTdhOGI1MDEzMWU1ZDc3OWRiNjk0NzY4MmIwZjc0OTRmNjU4MTVkOGJmNTM1OGU0YmQ0NzFjYWFhNyIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "pink_light_green",
+          "displayName": "Pink Light Green",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTYyNjU0NTM5MzcsInByb2ZpbGVJZCI6IjVlMjVjMjRmYjEwYjQxOWY5YjNhNDMxYjI5NjNiNDZhIiwicHJvZmlsZU5hbWUiOiJ2NHIxbiIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2IzNWQxZDU4N2JlNzgwMDUzZGU2NjAwN2NmYTgxYjM0ZWU1ZjZkMmI2ZjJmNDMxNWY1YTI1YmU5ODcwNWM4NmYiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "pink_light_pink",
+          "displayName": "Pink Light Pink",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTYyNjU0NTY4NzEsInByb2ZpbGVJZCI6IjhlNjAzNjUxZDJlNDQyZWFiOTU4YzhhOGNiYWJhOGY2IiwicHJvZmlsZU5hbWUiOiJTdG9pY19TaWdtYSIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2QyNTBlMmQzN2QxNGIwMzQ1MGMyMzg5NzZiYjAxM2I5Zjg0YjI0Yjk1ZTQ0MjQ0ZWY4YWEwMDJkMmE0ZDg3YzUiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "pink_purple",
+          "displayName": "Pink Purple",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTYyNjU0NTY2MjYsInByb2ZpbGVJZCI6IjNlOGE4ODIzZmVkYjRkZjA4NGZmMTU2ZDdkMzRjMzE3IiwicHJvZmlsZU5hbWUiOiJoYXplbHByZXR6ZWwiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwczovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9mOWYwZDE5YWJiYTZmNmYwZWNiOWQxMjY1MjM3ZjYwMjc5MjA1NzQ1YzQ4MzQ4OGY3MDg4ZDU3NTY0NTg0NmFiIiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "stick_aqua",
+          "displayName": "Stick Aqua",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTYyNjU0NjE2NDcsInByb2ZpbGVJZCI6IjE3YzJhNDI2NjIxYzQxNTc5NmRmMjZkZTAwYzdmNGU1IiwicHJvZmlsZU5hbWUiOiJSYWRBcnRodXI4MiIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzQ3NDUxYzVkMTZlMzM3OGMyNjg0NDM0NWIzOTU4MDcyZjNjMTM3NGM4MmU1YTdmZmJmYjBhYTAyMGUxYjNmNyIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "stick_black",
+          "displayName": "Stick Black",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTYyNjU0NjI4MTIsInByb2ZpbGVJZCI6ImU3MzgxNjNlNjAzYzQxMWQ5ODgzM2JjOTJlMjhjYjJhIiwicHJvZmlsZU5hbWUiOiJYZW5va3JhdGVzUml0dmEiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwczovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yZDQ3Mjg4YjIxMjlhOGMwMWQ1MGRmZmNmNjRkZjI4NGUzYTIwN2QzOGNjOTkzMTZhM2M4ODQ5OTA2OTU5ZTIyIiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "stick_blue",
+          "displayName": "Stick Blue",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTYyNjU0ODg4ODEsInByb2ZpbGVJZCI6IjZhODJhM2I0M2FhYTQ1MGI5MmFmNGY5YzllMGM5MWZlIiwicHJvZmlsZU5hbWUiOiJKYW5lVm9pZDExIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cHM6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzFlOTEwMjNjZWJlYTMxYTc2N2Y4MzI5YjE2ZjgxMzdkNTY0Y2Q1ZDY2ZDE4NDMxZjEwMWE5ZjBkMmU3YTNkZCIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "stick_hot_pink",
+          "displayName": "Stick Hot Pink",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTYyNjU0NjM3NDksInByb2ZpbGVJZCI6ImVmYjVlZDZiNWM5NTQ4MGVhYWYyMDJkMjE5ZWY2MGM1IiwicHJvZmlsZU5hbWUiOiJNaWtlSHdhazAwMSIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2U4YzQwM2JkOGNlMjBiNGViMTBjMThhNmE5MWJmMmNmYzgzZGYwNWFkYmZmMWNiMjlhZjc1MGYzNDQ3NTNiMTkiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "stick_light_green",
+          "displayName": "Stick Light Green",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTYyNjU0ODcwNzksInByb2ZpbGVJZCI6IjBmZWMxOWI1MzU1NDQxZDRiZDUxMTlmYTExYTYwYjJiIiwicHJvZmlsZU5hbWUiOiJNb3ZpZVBhcmtNQyIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2I1ZTM2YjJjNGZlMDZkNDY5N2JlMDY2N2M5ZDA5ZWJmMWE4NjBmOTBlMDgxNGZlYjJhYTA5NzY0YTFmMDVhNDgiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "stick_light_pink",
+          "displayName": "Stick Light Pink",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTYyNjU0NjM5MzQsInByb2ZpbGVJZCI6ImUzNmUxYWU3NjU0YTQ1N2FiMzExMGMwNjU5YzE2OWQyIiwicHJvZmlsZU5hbWUiOiJjbG9tcCIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzY0NzcxYzAzZTU4NWYwMTFjNGFiMTBjYzQ1MTMyMTI5YWZkMTE3NTY5MzVmMWJmYjE3NGQzZDE0MTY2NGFhYjQiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "stick_purple",
+          "displayName": "Stick Purple",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTYyNjU0ODg4MjIsInByb2ZpbGVJZCI6IjYxNTU1MzI5NjY5YzRkMDliYWI4YmU0M2RhZTBhNGMzIiwicHJvZmlsZU5hbWUiOiJOb3Ryb19DbGllbnQiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwczovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS80YjJkOWYxYjIyYTE0MjgxMjgxMTFlMGYwZGFkOGUwMzEzMjQwNDc0MTA4ZWEzODNmYThiYmYzYTdjM2Y3YWI2IiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0"
+          ],
+          "fixedFrameTicks": 200
         }
       ]
     },
@@ -15934,6 +16305,143 @@
         "ewogICJ0aW1lc3RhbXAiIDogMTY3MTgzNjAxMzQzMCwKICAicHJvZmlsZUlkIiA6ICJlZTg4M2RmMjM0ZWI0YWM1YTFlNDEwODhhYzZkZWIxNyIsCiAgInByb2ZpbGVOYW1lIiA6ICJUdW5lc0Jsb2NrIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzgzNGE2YjI4MGI0YWRlOGI2YjA0ZGE0YTA3ZTJiMzU3NzEyYTAwMDVmY2MzZmRjMjEzZDRhMGIwNGIxMzljZWYiCiAgICB9CiAgfQp9"
       ],
       "fixedFrameTicks": 3
+    },
+    {
+      "id": "reindeer_pet_elemental",
+      "displayName": "Elemental Reindeer Pet Skin",
+      "tags": [
+        "reindeer_pet"
+      ],
+      "variants": [
+        {
+          "id": "black_and_blue",
+          "displayName": "Black and Blue",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMzIyMDU1MjAsInByb2ZpbGVJZCI6ImU3NWNlOTUxNzU5YjQyZWViZjhmZWNkOGFiMzRiMzYzIiwicHJvZmlsZU5hbWUiOiJfS0tYRF8iLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwczovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hMDE0MmYzZDBjNmFlYWYxMzJjOWFkM2FhMzRlYmY4Mjc3YWNhMThlMmQyYWZmNjE5MzFhNzVhZTRkNTg5YWM0IiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "black_and_green",
+          "displayName": "Black and Green",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMzIyNjg1ODMsInByb2ZpbGVJZCI6ImY2OGEyYTY1M2Q2NTQ1NDU4MTRkODQ5Yjk2ZTQwOWU5IiwicHJvZmlsZU5hbWUiOiJMdWdhdHR1Iiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cHM6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTMzZWFlOWUxNWI3ZjE0Y2ZlN2I3NjM3YmRlMzQ0OWRmOTc3NzM4YmJkMjkzZWE5NTRkMmI2Nzk4NjE1ZjgwNyIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "black_and_magenta",
+          "displayName": "Black and Magenta",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMzIyMDkwNDgsInByb2ZpbGVJZCI6IjRiOTVjMjZjZTAwMTRlNTE5Njc4NzZjZTMzMDA3OWY3IiwicHJvZmlsZU5hbWUiOiJTdHJhd2JlcnJ5T2NlYW4iLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwczovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS85NzE0ZDJhZjE4ODQzZDE0OTZmOGY2ZDE5YWI0MzBmZDYzZjFhMTFjMzY2MmYxMDMxYWExYWFkM2I5OTlmNGEzIiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "black_and_orange",
+          "displayName": "Black and Orange",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMzIyMTA0MTIsInByb2ZpbGVJZCI6IjdiYWJjYTE0ZTYwMjQxMmVhMzdiNTk2NTUwZmQ5ZGJhIiwicHJvZmlsZU5hbWUiOiJNaWthX05vZWwiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwczovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8zYzY4NDJlOTVkNGI3ZWFlMzA1NGUyZWRkMTYyMjhlYWQwNjhlNjA2ODY3MzJiZDI0MjA1MDRkMGU1ODFmYTI2IiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "black_and_pink",
+          "displayName": "Black and Pink",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMzIyMTI3NzksInByb2ZpbGVJZCI6IjlmMmJjYzUzZThjMzQ5NjhhNzljNzQ1MTFhZDY2ZDJjIiwicHJvZmlsZU5hbWUiOiJLYWJveWlvIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cHM6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzBhMzY5NTY1NDNmZGE0NzYzYWViOTAyMzQxNzE4OTczNTNkN2RmMDZhNTRlMWYzNmQ5ZTE3ODZhZGMyOWNmNyIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "black_and_purple",
+          "displayName": "Black and Purple",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMzIyMTI4ODMsInByb2ZpbGVJZCI6IjJmYjVkYmFhNjY1MDQ4YTJiNmFjNTlhYTY3OTkwNjM1IiwicHJvZmlsZU5hbWUiOiJkcmFnbG9uZXIiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwczovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS83ZDMyYmI1MTZmNjBlMzBhYTYyZDlmODVjMzZkMDFmMDg5OTYyYmZmZDJmYmM1ZDg1N2YwODFjNDhkZmZiZDVlIiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "black_and_red",
+          "displayName": "Black and Red",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMzIyMTQwOTQsInByb2ZpbGVJZCI6ImU2NjdlMjc5N2QwYzRjZWNhYTI5ZGU4OWM2Mzg4ZWMwIiwicHJvZmlsZU5hbWUiOiI3X2hwIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cHM6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzE0ZTc4ZmFhMjM2M2UxZTY2ODZhNmQ2NjU5OTc5MmJmZjMwNDEyMDdlZDE4ZTM2YWU1MTdlZTdhYzQ1ODgxNCIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "black_and_yellow",
+          "displayName": "Black and Yellow",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMzIyMTYzODUsInByb2ZpbGVJZCI6IjAzNDY3YTRjNzlkZTRkYzlhNDg3NTkwZjk2YTA4MWYyIiwicHJvZmlsZU5hbWUiOiJTaGFrYVlhbWkiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwczovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9mYmMyY2I0NmIxM2Y3MTU0NDVhOTgxNDNlNGMzOTdkOTg1YmI1Y2I2MDU5NGI3ZDUzYTE3MGY1MGQzNWE5MTQyIiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "white_and_blue",
+          "displayName": "White and Blue",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMzIyMTg1MjcsInByb2ZpbGVJZCI6IjI5YzYxNDIzYzAxNzRhYjg4ODBlYzYzMGVjMjJiZmMxIiwicHJvZmlsZU5hbWUiOiJSb2NvX2NvcCIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg2NDEzOTg0OTc4MmI3ODcwODdmZmY1Y2RiYzgwMDgyZGU2YzA1ZGZhN2JlMjc5YjAzOTlhZmYzZTYzNmM0OTEiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "white_and_green",
+          "displayName": "White and Green",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMzIyMTkyMTAsInByb2ZpbGVJZCI6ImUzNWJmZTFkNTg2ZTQ2ZjQ5NTZlYTcxMzA5ZTc4YTc5IiwicHJvZmlsZU5hbWUiOiJtdjFmb3JldmVyIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cHM6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGE1M2RlNjhhY2Q2YjhkYTUyZjI4ZDI0MjY3NTNiM2MzZGZhNmEwMzIzMzBlOWJmNDU4OTIzNzllNWJiOThlNiIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "white_and_magenta",
+          "displayName": "White and Magenta",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMzIyMjA2MTMsInByb2ZpbGVJZCI6IjcxMmQ1NjJlMmRiNzRjZmJhZWQ1NGYzZDY4MjFmMDQ4IiwicHJvZmlsZU5hbWUiOiJJbElsSWxJSUlJSWxJIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cHM6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2YyNmE3NDZiNGI4MjU0OTQ3YmI4NzZjNmFlNDRiOGI2MWQwNjgxZTBiNTFiYTE2OTMzZGYxOWQ2OTk3OTc4ZSIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "white_and_orange",
+          "displayName": "White and Orange",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMzIyMjE1OTAsInByb2ZpbGVJZCI6IjUzMTA3Y2E3N2UyNDQ1MDFhMWZlYzc3NTJkOWMwYmUxIiwicHJvZmlsZU5hbWUiOiJJX1ozdDRfSSIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2VmYWM2ZjVlMzdiYzIyMDE4MzQyYTgxODdiNzUyNWZmZmE4ZjhmNTNjZmVkOWE3YjFlMmM2MjkyNGFjY2Q3MTkiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "white_and_pink",
+          "displayName": "White and Pink",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMzIyMjMzNDUsInByb2ZpbGVJZCI6ImUzOTU2NTRjN2YyZTQ3MjRiYTRjYWEwOGRhODM0YmNmIiwicHJvZmlsZU5hbWUiOiJwZHNfXyIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzMxMDI2MzJiM2M1NmVjZWYyZjEwOGI3NmRlMDU2Mjc0OTI5NTcwODZmZDgxZjEzYTU3MDRlYjFhZDM1OWZlNjciLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "white_and_purple",
+          "displayName": "White and Purple",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMzIyMjQ2NjIsInByb2ZpbGVJZCI6IjhlNjAzNjUxZDJlNDQyZWFiOTU4YzhhOGNiYWJhOGY2IiwicHJvZmlsZU5hbWUiOiJTdG9pY19TaWdtYSIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2RlMWVhMjFlNDg5MzkwNWU1N2Y5YjU0MjQ2NmRiZjAyNzE4Y2Y5OGY2YjdhMzMwYjEyNTg2Y2ZmYTkzMjY2N2IiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "white_and_red",
+          "displayName": "White and Red",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMzIyMjY3MzAsInByb2ZpbGVJZCI6IjhkNDIyYWNiODEwYTQ3YzZhYTFkZDBhYzNiODZhNjZkIiwicHJvZmlsZU5hbWUiOiJjMGRld29sZiIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2E0Y2Y0MDZkMjZhYTQ3ZDA1MTMyYzBlYWE2YzJiMWIzNWI0YWQwM2ExYWY2NDhjZmU1NDM2YzcwYjMxODY4NGMiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        },
+        {
+          "id": "white_and_yellow",
+          "displayName": "White and Yellow",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTUwMzIyMjg0NDksInByb2ZpbGVJZCI6IjdiMTc2MGJiZWQ1OTQyNzViZTdmOGMwYWViZDMyZGI1IiwicHJvZmlsZU5hbWUiOiJpZ253aWxmcmV0bG92ZXIiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwczovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS85M2JiZDVmNjE1NjQyOGRjZWVlNmIyODU3NGM0NTQ3ZDExOGU0N2U0YjA4MmM1MzA5NGIzYzdhZmI5YmUxMzkiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+          ],
+          "fixedFrameTicks": 200
+        }
+      ]
     },
     {
       "id": "rift_ferret_pet_black_angora",
@@ -17423,7 +17931,7 @@
     },
     {
       "id": "scatha_pet_mecha",
-      "displayName": "Mecha Scatha Skin",
+      "displayName": "Mecha Scatha Pet Skin",
       "tags": [
         "scatha_pet"
       ],
@@ -18342,7 +18850,7 @@
       ]
     },
     {
-      "id": "skeleton_pet_fallen_kin",
+      "id": "skeleton_pet_fallen_king",
       "displayName": "Fallen King Skeleton Pet Skin",
       "tags": [
         "skeleton_pet"
@@ -18589,6 +19097,24 @@
           "displayName": "Violet",
           "frames": [
             "ewogICJ0aW1lc3RhbXAiIDogMTcwMTI1NTA3NjYzOSwKICAicHJvZmlsZUlkIiA6ICJkZTU3MWExMDJjYjg0ODgwOGZlN2M5ZjQ0OTZlY2RhZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJNSEZfTWluZXNraW4iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDFkZWQ2MjQwNTUyMmVjNzJiOGM0ZWYzMDZlMTA5OGIzZWRlNzY1ZDk3MWQ1NzRmZmEwM2MwYjA5OWY4MDNhNiIKICAgIH0KICB9Cn0"
+          ],
+          "fixedFrameTicks": 200
+        }
+      ]
+    },
+    {
+      "id": "snail_pet",
+      "displayName": "Snail Pet Skin",
+      "tags": [
+        "snail_pet"
+      ],
+      "separate": true,
+      "variants": [
+        {
+          "id": "decorated_shell",
+          "displayName": "Decorated Shell",
+          "frames": [
+            "eyJ0aW1lc3RhbXAiOjE3OTU1MzQzMjgyOTgsInByb2ZpbGVJZCI6ImI4NTQ1YzEwOWFmMTRkZGNiZjhmOGZmODhlNTY3Mjg5IiwicHJvZmlsZU5hbWUiOiJQdGFrb3B5c2tDWiIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzM4ZjZiMmI4ODNkYzJhYWNjNTg3NDJlNTQyNzM4YzcwZGZiMjJkMWJmYjM3OTY5NDNlNDhhMmE1ZDNjMjZhMDEiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
           ],
           "fixedFrameTicks": 200
         }

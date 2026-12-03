@@ -3,21 +3,21 @@
   "lists": [
     {
       "id": "hypixel_skyblock_helmet_skins",
-      "version": "3.1.1",
-      "path": "skin-lists/hypixel_skyblock_helmet_skins/3.1.1/hypixel_skyblock_helmet_skins.json",
-      "sha256": "d5fddc7031599115b41e94d7d2394f46ca6bd7555d788a854b760f4981733f6c"
+      "version": "3.2.0",
+      "path": "skin-lists/hypixel_skyblock_helmet_skins/3.2.0/hypixel_skyblock_helmet_skins.json",
+      "sha256": "a2282c710c62e0cd218f33bd5ac0b8ea1c4fc48977276e5400fe2c89b3dc2eea"
     },
     {
       "id": "hypixel_skyblock_pet_skins",
-      "version": "3.1.0",
-      "path": "skin-lists/hypixel_skyblock_pet_skins/3.1.0/hypixel_skyblock_pet_skins.json",
-      "sha256": "824a9dc8e728ec8a23e8f2a05699c3b3b9798dae0bd72975b0c5f4e19b35ba2b"
+      "version": "3.2.0",
+      "path": "skin-lists/hypixel_skyblock_pet_skins/3.2.0/hypixel_skyblock_pet_skins.json",
+      "sha256": "fa17b68a8e8a83f4ae6dbb8290ea8909996a1e860fa50a57f192ea03799da9b1"
     },
     {
       "id": "hypixel_skyblock_miscellaneous",
-      "version": "3.1.0",
-      "path": "skin-lists/hypixel_skyblock_miscellaneous/3.1.0/hypixel_skyblock_miscellaneous.json",
-      "sha256": "ccf78567b5b5d2be9b39eff4af710e152307e98fb42cc77ac81e0746faf27387"
+      "version": "3.2.0",
+      "path": "skin-lists/hypixel_skyblock_miscellaneous/3.2.0/hypixel_skyblock_miscellaneous.json",
+      "sha256": "4844d34a76b4da98de97fa9bc9b51151ecd3211bae2ae56bd4cb44bc79d2f120"
     },
     {
       "id": "hypixel_skyblock_dyes",
