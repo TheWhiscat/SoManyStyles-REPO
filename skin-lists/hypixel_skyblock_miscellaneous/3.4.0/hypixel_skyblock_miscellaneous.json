@@ -1,10 +1,10 @@
 {
   "metadata": {
     "name": "Hypixel SkyBlock Miscellaneous",
-    "version": "3.2.0",
-    "lastUpdated": "2026-12-04",
-    "status": "Contains 563 selectable appearances",
-    "patchNotes": "Last added: Ice Knight Minion Skin"
+    "version": "3.4.0",
+    "lastUpdated": "2026-12-11",
+    "status": "Contains 572 selectable appearances",
+    "patchNotes": "Added: Golem Helmet, Pufferfish Mask; moved Gold Golem Pet and Iron Golem Pet from Combat Pets to Mining Pets"
   },
   "sections": [
     {
@@ -1494,6 +1494,14 @@
               "fixedFrameTicks": 200
             },
             {
+              "id": "golem_helmet",
+              "displayName": "Golem Helmet",
+              "frames": [
+                "eyJ0aW1lc3RhbXAiOjE0OTg2ODk3NjgzNTAsInByb2ZpbGVJZCI6Ijc1N2Y5MGIyMjM0NDRiOGQ4ZGFjODI0MjMyZTJjZWNlIiwicHJvZmlsZU5hbWUiOiJNSEZfR29sZW0iLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwczovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84OTA5MWQ3OWVhMGY1OWVmN2VmOTRkN2JiYTZlNWYxN2YyZjdkNDU3MmM0NGY5MGY3NmM0ODE5YTcxNCJ9fX0"
+              ],
+              "fixedFrameTicks": 200
+            },
+            {
               "id": "hollow_helmet",
               "displayName": "Hollow Helmet",
               "frames": [
@@ -2459,7 +2467,7 @@
               "id": "golem_hat",
               "displayName": "Golem Hat",
               "frames": [
-                "eyJ0aW1lc3RhbXAiOjE0OTg2ODk3NjgzNTAsInByb2ZpbGVJZCI6Ijc1N2Y5MGIyMjM0NDRiOGQ4ZGFjODI0MjMyZTJjZWNlIiwicHJvZmlsZU5hbWUiOiJNSEZfR29sZW0iLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg5MDkxZDc5ZWEwZjU5ZWY3ZWY5NGQ3YmJhNmU1ZjE3ZjJmN2Q0NTcyYzQ0ZjkwZjc2YzQ4MTlhNzE0In19fQ"
+                "eyJ0aW1lc3RhbXAiOjE3OTYyNjE0NTc4ODUsInByb2ZpbGVJZCI6IjQ5OGNhNzZkZjA4MzQ3OGY4ZjQ2N2M4ZjU5NDAyOTUyIiwicHJvZmlsZU5hbWUiOiJHdWx0cm8iLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwczovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jODJmZjA2ZmQzMzgwMmFhYmZiNTU3Nzc1YTdlNWFjZDJhYzcyMWQwN2Y3MTFiMTNlNTkwN2VlM2Q4NTE3MzczIn19fQ"
               ],
               "fixedFrameTicks": 200
             },
@@ -2524,6 +2532,14 @@
               "displayName": "Pufferfish Hat",
               "frames": [
                 "ewogICJ0aW1lc3RhbXAiIDogMTU5MjA5OTYyMDY3MCwKICAicHJvZmlsZUlkIiA6ICIzZmM3ZmRmOTM5NjM0YzQxOTExOTliYTNmN2NjM2ZlZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJZZWxlaGEiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDRmN2YyMjAzZTNhODUwYjZjODNkY2U0N2ZkNjcxNGE2MmU0ZDc2NDhjMTZlZDFmZDlkYzgxNjhhYjNjNDg0ZiIKICAgIH0KICB9Cn0"
+              ],
+              "fixedFrameTicks": 200
+            },
+            {
+              "id": "pufferfish_mask",
+              "displayName": "Pufferfish Mask",
+              "frames": [
+                "eyJ0aW1lc3RhbXAiOjE3OTU1MDQyMzEyMDAsInByb2ZpbGVJZCI6ImUzNmUxYWU3NjU0YTQ1N2FiMzExMGMwNjU5YzE2OWQyIiwicHJvZmlsZU5hbWUiOiJjbG9tcCIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzIzZGRiM2E1OTI3NzM3NWY3ZWNmZmZhYTdkZmQyNjA0NDllM2YzZDlkYjU0NjU5ZDczOGY4NzA0ZmNmZjc2MTMiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
               ],
               "fixedFrameTicks": 200
             },
@@ -2874,8 +2890,8 @@
               "fixedFrameTicks": 200
             },
             {
-              "id": "gingerbread",
-              "displayName": "Gingerbread",
+              "id": "gingerbread_man",
+              "displayName": "Gingerbread Man",
               "frames": [
                 "ewogICJ0aW1lc3RhbXAiIDogMTU5MDU4NzU5MTY5OSwKICAicHJvZmlsZUlkIiA6ICI1YjQ5YmJjNzkzZmM0YTczYmIyZjJkOTYwMjk4YjhhMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJFa2VsZ2FucyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81NTJmNGM4NWUzZThkOTM3ZWM1OTg4NmM5ZDEyMmU0ZmEwNDU5YjM0NmUwNDMwMWNjZjEyZDNmMmY0Mjc5NTQzIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0"
               ],
@@ -3268,14 +3284,6 @@
               "displayName": "Golden Dragon Pet",
               "frames": [
                 "ewogICJ0aW1lc3RhbXAiIDogMTYyMDM1MDA5ODgyNiwKICAicHJvZmlsZUlkIiA6ICJiNWRkZTVmODJlYjM0OTkzYmMwN2Q0MGFiNWY2ODYyMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJsdXhlbWFuIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzJlOWY5YjFmYzAxNDE2NmNiNDZhMDkzZTUzNDliMmJmNmVkZDIwMWI2ODBkNjJlNDhkYmYzYWY5YjA0NTkxMTYiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ"
-              ],
-              "fixedFrameTicks": 200
-            },
-            {
-              "id": "golem_pet",
-              "displayName": "Golem Pet",
-              "frames": [
-                "eyJ0aW1lc3RhbXAiOjE0OTg2ODk3NjgzNTAsInByb2ZpbGVJZCI6Ijc1N2Y5MGIyMjM0NDRiOGQ4ZGFjODI0MjMyZTJjZWNlIiwicHJvZmlsZU5hbWUiOiJNSEZfR29sZW0iLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg5MDkxZDc5ZWEwZjU5ZWY3ZWY5NGQ3YmJhNmU1ZjE3ZjJmN2Q0NTcyYzQ0ZjkwZjc2YzQ4MTlhNzE0In19fQ"
               ],
               "fixedFrameTicks": 200
             },
@@ -3844,6 +3852,22 @@
               "displayName": "Goblin Pet",
               "frames": [
                 "ewogICJ0aW1lc3RhbXAiIDogMTcwNzg1NDE1MTM1NSwKICAicHJvZmlsZUlkIiA6ICI2OGQyMTg3MDBlYmU0YTliYWU0OTcyNTg3ZDIzNzA4OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJzbGVlcG5vdGZvcm1lIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzczMDlkOGRjMzVhNjM4YTA0YjkxNWEzYjE1YTE0NTJjZWVhZTBkN2VhNDJiY2RhZGIyMWIwMzA0Njk4NzUxNWMiCiAgICB9CiAgfQp9"
+              ],
+              "fixedFrameTicks": 200
+            },
+            {
+              "id": "gold_golem_pet",
+              "displayName": "Gold Golem Pet",
+              "frames": [
+                "eyJ0aW1lc3RhbXAiOjE3OTYyNjE0NTA2NzMsInByb2ZpbGVJZCI6IjRhZTkxMzkzNmE4ZTQxZTRhY2UxNjJiMjhiYzQzMzAzIiwicHJvZmlsZU5hbWUiOiJ6ZXJ2YXRpb24iLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwczovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8zNTBmMmU2YTY0M2E5ZTVlNTlkNjlkMDJhMTkyMTNhMDYzNTA4MDlkNzQwM2Y2YjkwODdjMTE2ZmNiZTIxMWMifX19"
+              ],
+              "fixedFrameTicks": 200
+            },
+            {
+              "id": "iron_golem_pet",
+              "displayName": "Iron Golem Pet",
+              "frames": [
+                "eyJ0aW1lc3RhbXAiOjE0OTg2ODk3NjgzNTAsInByb2ZpbGVJZCI6Ijc1N2Y5MGIyMjM0NDRiOGQ4ZGFjODI0MjMyZTJjZWNlIiwicHJvZmlsZU5hbWUiOiJNSEZfR29sZW0iLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg5MDkxZDc5ZWEwZjU5ZWY3ZWY5NGQ3YmJhNmU1ZjE3ZjJmN2Q0NTcyYzQ0ZjkwZjc2YzQ4MTlhNzE0In19fQ"
               ],
               "fixedFrameTicks": 200
             },
@@ -6855,21 +6879,43 @@
           ]
         },
         {
-          "id": "skyblock_power_orbs",
-          "displayName": "Skyblock Power Orbs",
+          "id": "skyblock_deployables",
+          "displayName": "Skyblock Deployables",
           "tags": [
-            "mana_flux_power_orb",
-            "overflux_power_orb",
-            "plasmaflux_power_orb",
+            "deployables",
             "power_orbs",
-            "radiant_power_orb"
+            "lanterns"
           ],
           "variants": [
+            {
+              "id": "glacite_lantern",
+              "displayName": "Glacite Lantern",
+              "frames": [
+                "eyJ0aW1lc3RhbXAiOjE3NzA4MTg3NTc5MzcsInByb2ZpbGVJZCI6IjM0MzM2ZGY2MjgyZTRlMmRiMjZhZDY2MTk3ZTk2MDkxIiwicHJvZmlsZU5hbWUiOiJDcm9zc3lOaWMiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwczovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9lNzVjNjZjMmE4ZjkyNzYyZGE1MzhiZjM0OWQyMDdmODEzMDI4Y2MxZmE1NjUyN2UyMGE0OTRmYzg1YjMwNzM0IiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0"
+              ],
+              "fixedFrameTicks": 200
+            },
+            {
+              "id": "golemheart_lantern",
+              "displayName": "Golemheart Lantern",
+              "frames": [
+                "eyJ0aW1lc3RhbXAiOjE3NzA4MTg3NDg2ODAsInByb2ZpbGVJZCI6IjRhNDVmZjc0MzY2OTRhM2JhNzc5N2FhODI3YjA0MzU2IiwicHJvZmlsZU5hbWUiOiJzcGlmZnRvcGlhNSIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2I3YjA2YjMyOTIzN2U3NDY5ZDA2NTBiYTE2N2FhOTYxMWVmMTM3M2MzYzJjNmJiZGRhN2IxMzc3M2M2YWE2OWYiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+              ],
+              "fixedFrameTicks": 200
+            },
             {
               "id": "mana_flux_power_orb",
               "displayName": "Mana Flux Power Orb",
               "frames": [
                 "ewogICJ0aW1lc3RhbXAiIDogMTYyMTM0MjI5MzI5NiwKICAicHJvZmlsZUlkIiA6ICI5MThhMDI5NTU5ZGQ0Y2U2YjE2ZjdhNWQ1M2VmYjQxMiIsCiAgInByb2ZpbGVOYW1lIiA6ICJCZWV2ZWxvcGVyIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzgyYWRhMWM3ZmNjOGNmMzVkZWZlYjk0NGE0ZjhmZmE5YTlkMjYwNTYwZmM3ZjVmNTgyNmRlODA4NTQzNTk2N2MiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ"
+              ],
+              "fixedFrameTicks": 200
+            },
+            {
+              "id": "mithril_lantern",
+              "displayName": "Mithril Lantern",
+              "frames": [
+                "eyJ0aW1lc3RhbXAiOjE3NzA4MTg3NjkwNTYsInByb2ZpbGVJZCI6ImMzZmY1Njk5ZmU1YjQ5NjZhNjNjN2ExMTM1MGNkYjI1IiwicHJvZmlsZU5hbWUiOiJUZWNobzkwMDAiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwczovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9kMmE2OTUyZDEzYWNmNjMxY2UxYmViYWEwODE1ZmNmOGE1N2Y2NmZmZjY5YmE1MTU5OWE5MzZhMTE2MGI2MTViIiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0"
               ],
               "fixedFrameTicks": 200
             },
@@ -6894,6 +6940,30 @@
               "displayName": "Radiant Power Orb",
               "frames": [
                 "ewogICJ0aW1lc3RhbXAiIDogMTYwNzQ0Nzk4NTQxNCwKICAicHJvZmlsZUlkIiA6ICI2OTBkMDM2OGM2NTE0OGM5ODZjMzEwN2FjMmRjNjFlYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJ5emZyXzciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzk0ZDBhMDY4ZWE1MGE5ZGUyY2VmMjNhOTJiY2E0YjM2NzhkMTJjYThhMTgxNWQxM2JlYWM5NGRmZDU1NzEyNSIKICAgIH0KICB9Cn0"
+              ],
+              "fixedFrameTicks": 200
+            },
+            {
+              "id": "titanium_lantern",
+              "displayName": "Titanium Lantern",
+              "frames": [
+                "eyJ0aW1lc3RhbXAiOjE3NzA4MTg3NzgxMjAsInByb2ZpbGVJZCI6ImJlNDEzZjgzZjhlYTQyMTQ4YzAyOTRhMmJjMjI3ZTY1IiwicHJvZmlsZU5hbWUiOiJGaWdodGJveTEwMyIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2RmNDZlYjAyZjY4NjBmMjc2ZjNiMDE1Nzc1MmE2YWRjYTZmYzQ0M2MyOGUxZTllNDFlZDJkY2YzMDQyODgyMTAiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
+              ],
+              "fixedFrameTicks": 200
+            },
+            {
+              "id": "umbrella",
+              "displayName": "Umbrella",
+              "frames": [
+                "eyJ0aW1lc3RhbXAiOjE3Mzk2NjQ0MDA4MjAsInByb2ZpbGVJZCI6ImNjYzE0YzZkNTAwMTQyMGZiYzFiOTIxMzZjYmY5ZTgxIiwicHJvZmlsZU5hbWUiOiJab25lX1gwODE1Iiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cHM6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWU0YTE3Y2M1MjkzYzFkNjFhMzdjYzc1NzQ2YmE2NGVkODZhMTdlMzQyZjJlNWI0MGRmYzhmZjg5OTc4YTU4MCIsIm1ldGFkYXRhIjp7Im1vZGVsIjoic2xpbSJ9fX19"
+              ],
+              "fixedFrameTicks": 200
+            },
+            {
+              "id": "will_o_wisp",
+              "displayName": "Will-o\u0027-wisp",
+              "frames": [
+                "eyJ0aW1lc3RhbXAiOjE3NzA4MTkwMTA4NDgsInByb2ZpbGVJZCI6IjI0NjU4MjY1ZWMyODQ1NjhhODcwMmQ5NWVjN2VhNzgzIiwicHJvZmlsZU5hbWUiOiJBcmdvc1oxMiIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzZlYzFhNjk1N2YwMmE0MjU4ZTY0ZGM3YzUyMDQ2M2Q5MjY0Nzg4ODQ5OTg0NWQ3ODRlZjBlN2FiZThmMzg0MDIiLCJtZXRhZGF0YSI6eyJtb2RlbCI6InNsaW0ifX19fQ"
               ],
               "fixedFrameTicks": 200
             }
