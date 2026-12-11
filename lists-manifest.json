@@ -9,15 +9,15 @@
     },
     {
       "id": "hypixel_skyblock_pet_skins",
-      "version": "3.2.0",
-      "path": "skin-lists/hypixel_skyblock_pet_skins/3.2.0/hypixel_skyblock_pet_skins.json",
-      "sha256": "fa17b68a8e8a83f4ae6dbb8290ea8909996a1e860fa50a57f192ea03799da9b1"
+      "version": "3.3.0",
+      "path": "skin-lists/hypixel_skyblock_pet_skins/3.3.0/hypixel_skyblock_pet_skins.json",
+      "sha256": "2df50ecc9873b7cd3a0a407805ff5fd1cca03652cd4e6bbbdd9c1ffa01b0715d"
     },
     {
       "id": "hypixel_skyblock_miscellaneous",
-      "version": "3.2.0",
-      "path": "skin-lists/hypixel_skyblock_miscellaneous/3.2.0/hypixel_skyblock_miscellaneous.json",
-      "sha256": "4844d34a76b4da98de97fa9bc9b51151ecd3211bae2ae56bd4cb44bc79d2f120"
+      "version": "3.3.0",
+      "path": "skin-lists/hypixel_skyblock_miscellaneous/3.3.0/hypixel_skyblock_miscellaneous.json",
+      "sha256": "4ef136bbffae1a98539f2b491043512aa85b997f3e2256172eb7a2345fa586a1"
     },
     {
       "id": "hypixel_skyblock_dyes",
